@@ -1,0 +1,5 @@
+cleaned/
+.env
+.env.*
+*.xlsx
+*.pbix
